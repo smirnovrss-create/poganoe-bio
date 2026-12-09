@@ -7,8 +7,8 @@
   <meta name="description" content="Подкаст и канал Поганое радио (Рома и Лена) о жизни и людях. Яндекс Музыка, Spotify и Telegram.">
   <meta name="theme-color" content="#070707">
   <link rel="icon" type="image/png" href="assets/faces.png">
-  <link rel="stylesheet" href="styles/tokens.css?v=9">
-  <link rel="stylesheet" href="styles/layout.css?v=9">
+  <link rel="stylesheet" href="styles/tokens.css?v=10">
+  <link rel="stylesheet" href="styles/layout.css?v=10">
 </head>
 <body>
   <main class="monolith">
@@ -85,7 +85,7 @@
           <path d="M24 42v9"/>
         </svg>
       </div>
-      <img class="hero-portrait hero-logo" src="assets/faces.webp?v=9" alt="Рома и Лена - Поганое радио" width="84" height="69">
+      <img class="hero-portrait hero-logo" src="assets/faces.webp?v=10" alt="Рома и Лена - Поганое радио" width="84" height="69">
       <div class="hero-copy">
         <h1 class="hero-title">POGANOE RADIO</h1>
         <p class="hero-sub">Подкаст и&nbsp;канал <span class="nowrap">о&nbsp;жизни и&nbsp;людях</span></p>
@@ -93,120 +93,89 @@
       <span class="age-stamp">18+</span>
     </header>
 
-    <section class="ep-section anim-block anim-d2" aria-label="Свежий выпуск на Яндекс Музыке">
-      <div class="ep-bar">
-        <span class="ep-bar-label">СВЕЖИЙ ВЫПУСК</span>
-        <span id="ep-num" class="ep-bar-num">#32</span>
-      </div>
-      <a id="ep-link" class="ep-strip" href="https://music.yandex.ru/album/40491527" target="_blank" rel="noopener noreferrer">
+    <div class="hub-stack">
+      <a id="ep-link" class="ep-card anim-block anim-d2" href="https://music.yandex.ru/album/40491527" target="_blank" rel="noopener noreferrer" aria-label="Свежий выпуск на Яндекс Музыке">
         <div class="ep-cover-wrap">
-          <img id="ep-cover" class="ep-cover" src="assets/faces.webp?v=9" alt="Обложка свежего выпуска" width="120" height="120">
+          <img id="ep-cover" class="ep-cover" src="assets/faces.webp?v=10" alt="Обложка свежего выпуска" width="120" height="120">
         </div>
         <div class="ep-body">
-          <div>
-            <h2 id="ep-title" class="ep-title">#32 Нейросеть вместо таролога: Марина у&nbsp;кулера, рынок на&nbsp;2,5 триллиона и&nbsp;брелок за&nbsp;пятьсот</h2>
-            <p id="ep-desc" class="ep-desc">Мой внутренний голос до&nbsp;сих пор не&nbsp;может забыть Марину из&nbsp;соседнего отдела...</p>
+          <div class="ep-eyebrow">
+            <span class="ep-dot" aria-hidden="true"></span>
+            <span>СВЕЖИЙ ВЫПУСК · <span id="ep-num">#32</span></span>
           </div>
+          <h2 id="ep-title" class="ep-title">Нейросеть вместо таролога: Марина у&nbsp;кулера...</h2>
           <span class="ep-cta-btn">
-            <svg width="15" height="15" viewBox="0 0 144 144" fill="currentColor" aria-hidden="true"><path d="m130.863 57.739-.468-2.327-19.788-3.457 11.498-15.557-1.337-1.462-16.913 8.11 2.139-21.54-1.738-.997-10.295 17.418L82.395 12H80.39l2.74 25.064-29.08-23.269-2.474.732 22.396 28.122-44.323-14.76-2.006 2.261L67.22 52.686l-54.618 4.521-.602 3.39 56.757 6.184-47.33 39.157 2.005 2.726 56.356-30.648-11.164 53.983h3.41l21.592-50.792 13.17 39.756 2.34-1.795-5.415-40.42 20.524 23.268 1.337-2.128-15.711-28.853 21.928 8.111.201-2.46-19.655-14.493 18.518-4.454Z"/></svg>
-            <span>ЯНДЕКС МУЗЫКА</span>
+            <svg width="14" height="14" viewBox="0 0 144 144" fill="currentColor" aria-hidden="true"><path d="m130.863 57.739-.468-2.327-19.788-3.457 11.498-15.557-1.337-1.462-16.913 8.11 2.139-21.54-1.738-.997-10.295 17.418L82.395 12H80.39l2.74 25.064-29.08-23.269-2.474.732 22.396 28.122-44.323-14.76-2.006 2.261L67.22 52.686l-54.618 4.521-.602 3.39 56.757 6.184-47.33 39.157 2.005 2.726 56.356-30.648-11.164 53.983h3.41l21.592-50.792 13.17 39.756 2.34-1.795-5.415-40.42 20.524 23.268 1.337-2.128-15.711-28.853 21.928 8.111.201-2.46-19.655-14.493 18.518-4.454Z"/></svg>
+            <span>Яндекс Музыка</span>
             <svg class="arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
           </span>
         </div>
       </a>
-    </section>
 
-    <nav class="index-list" aria-label="Главные площадки">
-      <a class="index-row index-row--featured anim-block anim-d3" href="https://t.me/poganoeradio" target="_blank" rel="noopener noreferrer">
-        <div class="row-left">
-          <span class="icon-frame icon-frame--featured" aria-hidden="true">
-            <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6c.2-.9-.6-1.6-1.5-1.3L2.6 10.1c-.9.3-.9 1.6 0 1.9l4.5 1.4 1.7 5.4c.2.7 1.1.9 1.6.4l2.5-2.5 4.7 3.5c.7.5 1.6.1 1.8-.7l2.5-14.5zM9.2 13.7l8.2-5.2-6.5 6.4-.3 2.9-1.4-4.1z"/></svg>
+      <a class="tg-card anim-block anim-d3" href="https://t.me/poganoeradio" target="_blank" rel="noopener noreferrer">
+        <div class="tg-left">
+          <span class="tg-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6c.2-.9-.6-1.6-1.5-1.3L2.6 10.1c-.9.3-.9 1.6 0 1.9l4.5 1.4 1.7 5.4c.2.7 1.1.9 1.6.4l2.5-2.5 4.7 3.5c.7.5 1.6.1 1.8-.7l2.5-14.5zM9.2 13.7l8.2-5.2-6.5 6.4-.3 2.9-1.4-4.1z"/></svg>
           </span>
-          <div class="row-copy">
-            <div class="row-title">TELEGRAM @POGANOERADIO</div>
-            <div class="row-sub">Ежедневные разборы и&nbsp;обсуждения</div>
+          <div class="tg-copy">
+            <div class="tg-title">TELEGRAM @POGANOERADIO</div>
+            <div class="tg-sub">Разборы, посты и&nbsp;обсуждения</div>
           </div>
         </div>
-        <svg class="arrow-diag row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+        <svg class="arrow-diag tg-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
       </a>
 
-      <a class="index-row anim-block anim-d4" href="https://open.spotify.com/show/1anuuaDix6LPfMKXji1vwN" target="_blank" rel="noopener noreferrer">
-        <div class="row-left">
-          <span class="icon-frame" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.8.8 0 0 1-1.1.3c-3-1.8-6.8-2.2-11.2-1.2a.8.8 0 1 1-.3-1.6c4.8-1.1 9-.6 12.3 1.4a.8.8 0 0 1 .3 1.1zm1.2-2.7a1 1 0 0 1-1.4.3c-3.4-2.1-8.6-2.7-12.7-1.5a1 1 0 0 1-.6-1.9c4.7-1.4 10.4-.7 14.3 1.7a1 1 0 0 1 .4 1.4zm.1-2.8C13.8 8.5 7 8.2 3.1 9.4a1.2 1.2 0 1 1-.7-2.2c4.5-1.4 12-1.1 16.7 1.7a1.2 1.2 0 1 1-1.2 2z"/></svg>
-          </span>
-          <div class="row-copy">
-            <div class="row-title">SPOTIFY</div>
-            <div class="row-sub">Все выпуски и&nbsp;аудиоспектакли</div>
-          </div>
-        </div>
-        <svg class="arrow-diag row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
-      </a>
-    </nav>
+      <nav class="platform-dock anim-block anim-d4" aria-label="Слушать на площадках">
+        <a class="dock-tile" href="https://open.spotify.com/show/1anuuaDix6LPfMKXji1vwN" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.8.8 0 0 1-1.1.3c-3-1.8-6.8-2.2-11.2-1.2a.8.8 0 1 1-.3-1.6c4.8-1.1 9-.6 12.3 1.4a.8.8 0 0 1 .3 1.1zm1.2-2.7a1 1 0 0 1-1.4.3c-3.4-2.1-8.6-2.7-12.7-1.5a1 1 0 0 1-.6-1.9c4.7-1.4 10.4-.7 14.3 1.7a1 1 0 0 1 .4 1.4zm.1-2.8C13.8 8.5 7 8.2 3.1 9.4a1.2 1.2 0 1 1-.7-2.2c4.5-1.4 12-1.1 16.7 1.7a1.2 1.2 0 1 1-1.2 2z"/></svg>
+          <span class="dock-label">Spotify</span>
+        </a>
+        <a class="dock-tile" href="https://podcasts.apple.com/ru/podcast/%D0%BF%D0%BE%D0%B3%D0%B0%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D0%B4%D0%B8%D0%BE/id1874305787" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="10" r="2.2" fill="currentColor"/><path d="M12 14v6"/><path d="M7.8 14.2a6 6 0 1 1 8.4 0"/><path d="M4.9 17.1a10 10 0 1 1 14.2 0"/></svg>
+          <span class="dock-label">Apple</span>
+        </a>
+        <a class="dock-tile" href="https://vk.com/podcasts-235822788" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/></svg>
+          <span class="dock-label">VK</span>
+        </a>
+        <a class="dock-tile" href="https://www.youtube.com/@poganoeradio" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.1a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.5A3 3 0 0 0 1 7.1C.5 9 .5 12 .5 12s0 3 .5 4.9a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.9.5-4.9s0-3-.5-4.9zM9.8 15.2V8.8L15.6 12l-5.8 3.2z"/></svg>
+          <span class="dock-label">YouTube</span>
+        </a>
+        <a class="dock-tile" href="https://zvuk.com/podcast/48704991" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4"/><path d="M8 7v10"/><path d="M12 4v16"/><path d="M16 7v10"/><path d="M20 10v4"/></svg>
+          <span class="dock-label">Звук</span>
+        </a>
+        <a class="dock-tile" href="https://music.youtube.com/playlist?list=PLXa6dlhJS6OaUKOHbm_XReatb92dfnth2" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="10,8.5 16,12 10,15.5" fill="currentColor" stroke="none"/></svg>
+          <span class="dock-label">YT Music</span>
+        </a>
+      </nav>
 
-    <section class="anim-block anim-d5" aria-label="Другие площадки">
-      <div class="sec-bar">ДРУГИЕ ПЛОЩАДКИ</div>
-      <div class="platform-grid platform-grid--2">
-        <a class="platform-cell" href="https://podcasts.apple.com/ru/podcast/%D0%BF%D0%BE%D0%B3%D0%B0%D0%BD%D0%BE%D0%B5-%D1%80%D0%B0%D0%B4%D0%B8%D0%BE/id1874305787" target="_blank" rel="noopener noreferrer">
-          <span class="platform-id">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="10" r="2.2" fill="currentColor"/><path d="M12 14v6"/><path d="M7.8 14.2a6 6 0 1 1 8.4 0"/><path d="M4.9 17.1a10 10 0 1 1 14.2 0"/></svg>
-            <span class="platform-name">Apple Podcasts</span>
-          </span>
+      <div class="utility-row anim-block anim-d5">
+        <a class="utility-link" href="https://boosty.to/poganoeradio" target="_blank" rel="noopener noreferrer">
+          <span>Поддержать</span>
           <svg class="arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
         </a>
-        <a class="platform-cell" href="https://vk.com/podcasts-235822788" target="_blank" rel="noopener noreferrer">
-          <span class="platform-id">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/></svg>
-            <span class="platform-name">VK Подкасты</span>
-          </span>
+        <span class="utility-sep" aria-hidden="true">·</span>
+        <a class="utility-link" href="https://t.me/pgradio" target="_blank" rel="noopener noreferrer">
+          <span>Написать нам</span>
           <svg class="arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
         </a>
       </div>
-
-      <div class="platform-grid platform-grid--3">
-        <a class="platform-cell platform-cell--compact" href="https://www.youtube.com/@poganoeradio" target="_blank" rel="noopener noreferrer">
-          <span class="platform-id">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.1a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.5A3 3 0 0 0 1 7.1C.5 9 .5 12 .5 12s0 3 .5 4.9a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.9.5-4.9s0-3-.5-4.9zM9.8 15.2V8.8L15.6 12l-5.8 3.2z"/></svg>
-            <span class="platform-name">YouTube</span>
-          </span>
-        </a>
-        <a class="platform-cell platform-cell--compact" href="https://zvuk.com/podcast/48704991" target="_blank" rel="noopener noreferrer">
-          <span class="platform-id">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4"/><path d="M8 7v10"/><path d="M12 4v16"/><path d="M16 7v10"/><path d="M20 10v4"/></svg>
-            <span class="platform-name">Звук</span>
-          </span>
-        </a>
-        <a class="platform-cell platform-cell--compact" href="https://music.youtube.com/playlist?list=PLXa6dlhJS6OaUKOHbm_XReatb92dfnth2" target="_blank" rel="noopener noreferrer">
-          <span class="platform-id">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="10,8.5 16,12 10,15.5" fill="currentColor" stroke="none"/></svg>
-            <span class="platform-name">YT Music</span>
-          </span>
-        </a>
-      </div>
-    </section>
-
-    <div class="utility-grid anim-block anim-d6">
-      <a class="utility-link" href="https://boosty.to/poganoeradio" target="_blank" rel="noopener noreferrer">
-        <span>Поддержать</span>
-        <svg class="arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
-      </a>
-      <a class="utility-link" href="https://t.me/pgradio" target="_blank" rel="noopener noreferrer">
-        <span>Написать нам</span>
-        <svg class="arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
-      </a>
     </div>
 
     <section class="bottom-stage anim-block anim-d6" aria-label="Сюжет и выходные данные">
       <div id="studio-stage" class="studio-stage" role="button" tabindex="0" aria-label="Пауза или запуск анимации сюжета" title="Нажмите, чтобы остановить или запустить анимацию">
         <picture class="story-picture">
-          <source srcset="assets/story-static.png?v=9" media="(prefers-reduced-motion: reduce)">
-          <img id="story-anim" class="story-art" src="assets/story.webp?v=9" data-anim="assets/story.webp?v=9" data-static="assets/story-static.png?v=9" alt="Рисованная анимация Поганого радио" width="580" height="306">
+          <source srcset="assets/story-static.png?v=10" media="(prefers-reduced-motion: reduce)">
+          <img id="story-anim" class="story-art" src="assets/story.webp?v=10" data-anim="assets/story.webp?v=10" data-static="assets/story-static.png?v=10" alt="Рисованная анимация Поганого радио" width="580" height="306">
         </picture>
       </div>
       <footer class="colophon">POGANOE RADIO · 18+</footer>
     </section>
   </main>
 
-  <script src="app.js?v=9" defer></script>
+  <script src="app.js?v=10" defer></script>
 </body>
 </html>

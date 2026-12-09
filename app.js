@@ -98,9 +98,10 @@
       var fullTitle = String(ep.title);
       var numMatch = fullTitle.match(/#\d+/);
       if (numEl && numMatch) numEl.textContent = numMatch[0];
-      var maxTitleLen = window.innerWidth < 400 ? 78 : 96;
+      var titleBody = fullTitle.replace(/^#\d+\s+/, '');
+      var maxTitleLen = window.innerWidth < 400 ? 60 : 72;
       if (titleEl) {
-        var displayTitle = fullTitle.length > maxTitleLen ? cleanSummary(fullTitle, maxTitleLen) : bindPrepositions(fullTitle);
+        var displayTitle = titleBody.length > maxTitleLen ? cleanSummary(titleBody, maxTitleLen) : bindPrepositions(titleBody);
         titleEl.textContent = displayTitle;
       }
       if (descEl && ep.summary) descEl.textContent = cleanSummary(ep.summary, 76);
