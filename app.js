@@ -51,33 +51,33 @@
   }
 
   var epLink = document.getElementById('ep-link');
-  if (epLink) {
-    var ua = navigator.userAgent || '';
-    var isAndroid = /Android/i.test(ua);
-    var isIOS = /iPhone|iPad|iPod/i.test(ua);
-    var isInApp = /Instagram|FBAN|FBAV|Telegram/i.test(ua);
-    var webUrl = epLink.href;
+  var spotifyLink = document.querySelector('a[href*="open.spotify.com/show/"]');
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua);
+  var isInApp = /Instagram|FBAN|FBAV|Telegram|Barcelona/i.test(ua);
+
+  function bindNativeHandoff(el, androidIntentUrl, iosSchemeUrl) {
+    if (!el) return;
+    var webUrl = el.href;
     if (isAndroid || isIOS) {
-      epLink.removeAttribute('target');
+      el.removeAttribute('target');
     }
     if (isAndroid) {
-      epLink.addEventListener('click', function (ev) {
+      el.addEventListener('click', function (ev) {
         ev.preventDefault();
         var fallback = encodeURIComponent(webUrl);
-        window.location.href =
-          'intent://music.yandex.ru/album/40491527#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=ru.yandex.music;S.browser_fallback_url=' +
-          fallback +
-          ';end';
+        window.location.href = androidIntentUrl + ';S.browser_fallback_url=' + fallback + ';end';
       });
     } else if (isIOS && isInApp) {
-      epLink.addEventListener('click', function (ev) {
+      el.addEventListener('click', function (ev) {
         ev.preventDefault();
         var leftPage = false;
         var onHide = function () {
           if (document.hidden) leftPage = true;
         };
         document.addEventListener('visibilitychange', onHide, { once: true });
-        window.location.href = 'yandexmusic://album/40491527';
+        window.location.href = iosSchemeUrl;
         setTimeout(function () {
           document.removeEventListener('visibilitychange', onHide);
           if (!leftPage && !document.hidden) {
@@ -87,6 +87,17 @@
       });
     }
   }
+
+  bindNativeHandoff(
+    epLink,
+    'intent://music.yandex.ru/album/40491527#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=ru.yandex.music',
+    'yandexmusic://album/40491527'
+  );
+  bindNativeHandoff(
+    spotifyLink,
+    'intent://open.spotify.com/show/1anuuaDix6LPfMKXji1vwN#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.spotify.music',
+    'spotify:show:1anuuaDix6LPfMKXji1vwN'
+  );
 
   fetch('https://social.qv9node.win/api/latest-episode', { cache: 'no-store' })
     .then(function (resp) {
