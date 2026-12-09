@@ -64,7 +64,7 @@ body::before {
   align-content: center;
   align-items: center;
   gap: 14px;
-  padding: 8px 52px 8px 18px;
+  padding: 8px 42px 8px 10px;
 }
 
 .hero > *:not(.mic-rain):not(.age-stamp) {
@@ -78,7 +78,7 @@ body::before {
   pointer-events: none;
   z-index: 1;
   overflow: hidden;
-  color: rgba(245, 245, 243, 0.24);
+  color: rgba(245, 245, 243, 0.28);
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
   mask-image: linear-gradient(180deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
 }
@@ -89,17 +89,19 @@ body::before {
   opacity: 0;
 }
 
-.mic-1 { left: 25%; width: 32px; height: 38px; top: 10%; opacity: 0.15; transform: rotate(-16deg); }
-.mic-2 { left: 36%; width: 28px; height: 34px; top: 44%; opacity: 0.14; transform: rotate(12deg); }
-.mic-3 { left: 48%; width: 36px; height: 42px; top: 14%; opacity: 0.15; transform: rotate(-10deg); }
-.mic-4 { left: 59%; width: 30px; height: 36px; top: 38%; opacity: 0.15; transform: rotate(15deg); }
-.mic-5 { left: 69%; width: 34px; height: 40px; top: 10%; opacity: 0.14; transform: rotate(-12deg); }
-.mic-6 { left: 77%; width: 28px; height: 34px; top: 48%; opacity: 0.15; transform: rotate(14deg); }
+.drop-1 { left: 14%; width: 32px; height: 38px; opacity: 0.22; }
+.drop-2 { left: 25%; width: 28px; height: 34px; opacity: 0.20; }
+.drop-3 { left: 36%; width: 36px; height: 42px; opacity: 0.22; }
+.drop-4 { left: 47%; width: 30px; height: 36px; opacity: 0.21; }
+.drop-5 { left: 58%; width: 32px; height: 38px; opacity: 0.22; }
+.drop-6 { left: 68%; width: 28px; height: 34px; opacity: 0.20; }
+.drop-7 { left: 77%; width: 34px; height: 40px; opacity: 0.22; }
+.drop-8 { left: 85%; width: 30px; height: 36px; opacity: 0.21; }
 
 .hero-portrait {
   width: auto;
-  height: clamp(58px, 8.6vh, 80px);
-  max-width: 108px;
+  height: clamp(68px, 10.4vh, 106px);
+  max-width: 132px;
   object-fit: contain;
   flex-shrink: 0;
   z-index: 4;
@@ -118,18 +120,19 @@ body::before {
 .hero-title {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(25px, 6.8vw, 35px);
-  line-height: 0.96;
+  font-size: clamp(26px, 7.6vw, 42px);
+  line-height: 0.94;
   letter-spacing: -0.01em;
   text-transform: uppercase;
+  white-space: nowrap;
   color: var(--ink-white);
   text-shadow: 0 2px 12px rgba(7, 7, 7, 0.92);
 }
 
 .hero-sub {
   margin-top: 5px;
-  font-size: 12.5px;
-  line-height: 1.3;
+  font-size: clamp(13px, 3.6vw, 15.5px);
+  line-height: 1.26;
   color: var(--ink-silver);
   text-shadow: 0 2px 12px rgba(7, 7, 7, 0.92);
 }
@@ -140,8 +143,8 @@ body::before {
 
 .age-stamp {
   position: absolute;
-  top: 12px;
-  right: 16px;
+  top: 10px;
+  right: 10px;
   z-index: 4;
   background: rgba(7, 7, 7, 0.88);
   font-family: var(--font-mono);
@@ -156,7 +159,7 @@ body::before {
 
 /* 2. Inset Gallery Hub Stack */
 .hub-stack {
-  padding: 0 16px;
+  padding: 0 10px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -466,7 +469,7 @@ body::before {
   flex: 1 1 0;
   min-height: 92px;
   width: 100%;
-  padding: 2px 6px 22px;
+  padding: 0 0 18px;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -490,6 +493,8 @@ body::before {
   height: 100%;
   object-fit: contain;
   object-position: center bottom;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
   transition: opacity 0.25s var(--ease-out);
 }
 
@@ -541,27 +546,27 @@ a:focus-visible {
   }
   .hero {
     flex: 0 0 auto;
-    height: 152px;
-    min-height: 152px;
+    height: 164px;
+    min-height: 164px;
     gap: 18px;
-    padding: 16px 64px 16px 28px;
+    padding: 14px 58px 14px 22px;
   }
   .age-stamp {
     top: 14px;
     right: 18px;
   }
   .hero-portrait {
-    height: 78px;
-    max-width: 112px;
+    height: 92px;
+    max-width: 124px;
   }
   .hero-title {
-    font-size: 40px;
+    font-size: 46px;
   }
   .hero-sub {
-    font-size: 13.5px;
+    font-size: 15px;
   }
   .hub-stack {
-    padding: 0 28px;
+    padding: 0 22px;
     gap: 12px;
   }
   .ep-card {
@@ -595,15 +600,15 @@ a:focus-visible {
   }
   .bottom-stage {
     flex: 0 0 auto;
-    height: 152px;
-    min-height: 152px;
+    height: 164px;
+    min-height: 164px;
   }
   .studio-stage {
     flex: 0 0 auto;
-    height: 152px;
-    min-height: 152px;
+    height: 164px;
+    min-height: 164px;
     max-height: none;
-    padding: 4px 14px 22px;
+    padding: 0 0 18px;
   }
   .story-art {
     width: 100%;
@@ -629,7 +634,7 @@ a:focus-visible {
   @keyframes micFall {
     0% {
       opacity: 0;
-      transform: translateY(-48px) rotate(-14deg);
+      transform: translateY(-52px) rotate(-14deg);
     }
     18% {
       opacity: 0.95;
@@ -639,21 +644,23 @@ a:focus-visible {
     }
     100% {
       opacity: 0;
-      transform: translateY(210px) rotate(14deg);
+      transform: translateY(240px) rotate(14deg);
     }
   }
 
   .mic-drop {
     top: 0;
     opacity: 0;
-    animation: micFall 8.5s linear infinite;
+    animation: micFall 9s linear infinite;
   }
-  .mic-1 { animation-duration: 7.4s; animation-delay: -1.1s; }
-  .mic-2 { animation-duration: 9.6s; animation-delay: -4.2s; }
-  .mic-3 { animation-duration: 7.0s; animation-delay: -5.3s; }
-  .mic-4 { animation-duration: 10.4s; animation-delay: -2.6s; }
-  .mic-5 { animation-duration: 8.1s; animation-delay: -6.1s; }
-  .mic-6 { animation-duration: 8.9s; animation-delay: -3.5s; }
+  .drop-1 { animation-duration: 7.4s; animation-delay: -1.1s; }
+  .drop-2 { animation-duration: 9.8s; animation-delay: -4.6s; }
+  .drop-3 { animation-duration: 6.8s; animation-delay: -5.3s; }
+  .drop-4 { animation-duration: 11.4s; animation-delay: -2.4s; }
+  .drop-5 { animation-duration: 8.3s; animation-delay: -6.2s; }
+  .drop-6 { animation-duration: 10.6s; animation-delay: -3.5s; }
+  .drop-7 { animation-duration: 7.9s; animation-delay: -7.1s; }
+  .drop-8 { animation-duration: 12.2s; animation-delay: -1.8s; }
 
   .anim-block {
     animation: revealUp 0.52s var(--ease-out) both;
