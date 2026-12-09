@@ -1,0 +1,36 @@
+@font-face {
+  font-family: 'OswaldPG';
+  src: url('../assets/fonts/Oswald.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GolosPG';
+  src: url('../assets/fonts/GolosText.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MonoPG';
+  src: url('../assets/fonts/IBMPlexMono-Medium.ttf') format('truetype');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --bg-obsidian: #070707;
+  --bg-strip: #0E0E0E;
+  --bg-surface: #141414;
+  --ink-white: #F5F5F3;
+  --ink-silver: #9A9A96;
+  --ink-dim: #6C6C68;
+  --line: rgba(255, 255, 255, 0.16);
+  --line-strong: rgba(255, 255, 255, 0.42);
+  --radius-sharp: 2px;
+  --font-display: 'OswaldPG', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'GolosPG', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'MonoPG', ui-monospace, SFMono-Regular, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
