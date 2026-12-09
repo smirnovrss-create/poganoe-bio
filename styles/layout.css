@@ -42,13 +42,15 @@ body::before {
   height: 100dvh;
   min-height: 100dvh;
   background: var(--bg-obsidian);
-  display: grid;
-  grid-template-rows: minmax(106px, 0.28fr) auto minmax(150px, 0.72fr);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-@media (max-height: 620px) {
+@media (max-height: 690px) {
   .monolith {
     height: auto;
+    min-height: 100dvh;
   }
 }
 
@@ -60,17 +62,18 @@ body::before {
   transition: transform 0.24s var(--ease-out);
 }
 
-/* 1. Top Masthead Bookend (Compact, High-Impact Hierarchy) */
+/* 1. Top Masthead Bookend (Proportional dvh Hierarchy) */
 .hero {
   position: relative;
   overflow: hidden;
-  min-height: 102px;
+  flex: 0.25 0 auto;
+  min-height: 104px;
   display: grid;
   grid-template-columns: auto 1fr;
   align-content: center;
   align-items: center;
-  gap: 12px;
-  padding: 12px 14px 8px 10px;
+  gap: 13px;
+  padding: clamp(10px, 1.6dvh, 18px) 14px clamp(6px, 1.0dvh, 12px) 10px;
 }
 
 .hero > *:not(.mic-rain):not(.age-stamp) {
@@ -106,8 +109,8 @@ body::before {
 
 .hero-portrait {
   width: auto;
-  height: clamp(82px, 11.2dvh, 118px);
-  max-width: 146px;
+  height: clamp(82px, 12.2dvh, 124px);
+  max-width: 152px;
   object-fit: contain;
   flex-shrink: 0;
   z-index: 4;
@@ -126,7 +129,7 @@ body::before {
 .hero-title {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(29px, 8.6vw, 45px);
+  font-size: clamp(30px, 8.8vw, 46px);
   line-height: 0.94;
   letter-spacing: -0.01em;
   text-transform: uppercase;
@@ -136,8 +139,8 @@ body::before {
 }
 
 .hero-sub {
-  margin-top: 4px;
-  font-size: clamp(13.5px, 3.7vw, 16.5px);
+  margin-top: 5px;
+  font-size: clamp(14px, 3.8vw, 17px);
   line-height: 1.24;
   color: var(--ink-silver);
   text-shadow: 0 2px 12px rgba(7, 7, 7, 0.92);
@@ -163,21 +166,24 @@ body::before {
   line-height: 1.2;
 }
 
-/* 2. Inset Gallery Hub Stack */
+/* 2. Inset Gallery Hub Stack (Fluidly Expands Above Natural Cat Height) */
 .hub-stack {
-  padding: 0 10px;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 0 10px clamp(4px, 1.0dvh, 12px);
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  justify-content: space-evenly;
+  gap: clamp(8px, 1.4dvh, 15px);
 }
 
 /* Fresh Episode Inset Card */
 .ep-card {
   display: grid;
-  grid-template-columns: 104px 1fr;
-  gap: 13px;
+  grid-template-columns: clamp(96px, 13.5dvh, 124px) 1fr;
+  gap: 14px;
   align-items: center;
-  padding: 11px 13px;
+  padding: clamp(11px, 1.8dvh, 18px) 14px;
   background: #111111;
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 12px;
@@ -187,8 +193,8 @@ body::before {
 }
 
 .ep-cover-wrap {
-  width: 104px;
-  height: 104px;
+  width: clamp(96px, 13.5dvh, 124px);
+  height: clamp(96px, 13.5dvh, 124px);
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.18);
   overflow: hidden;
@@ -217,7 +223,7 @@ body::before {
   align-items: center;
   gap: 7px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: clamp(10.5px, 1.35dvh, 12px);
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -235,8 +241,8 @@ body::before {
 .ep-title {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(16.5px, 4.4vw, 19.5px);
-  line-height: 1.14;
+  font-size: clamp(16.5px, 4.5vw, 20.5px);
+  line-height: 1.15;
   letter-spacing: 0.01em;
   text-transform: uppercase;
   color: var(--ink-white);
@@ -253,7 +259,7 @@ body::before {
   width: fit-content;
   margin-top: 2px;
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: clamp(11.5px, 1.45dvh, 13px);
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -262,7 +268,7 @@ body::before {
   background: rgba(245, 245, 243, 0.10);
   border: 1px solid rgba(245, 245, 243, 0.46);
   border-radius: 7px;
-  padding: 5px 11px;
+  padding: clamp(6px, 0.9dvh, 9px) 13px;
   transition: color 0.22s var(--ease-out), background-color 0.22s var(--ease-out), border-color 0.22s var(--ease-out);
 }
 
@@ -300,7 +306,7 @@ body::before {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 9px 13px;
+  padding: clamp(10px, 1.7dvh, 16px) 15px;
   background: var(--ink-white);
   color: var(--bg-obsidian);
   border: 1px solid var(--ink-white);
@@ -317,8 +323,8 @@ body::before {
 }
 
 .tg-badge {
-  width: 36px;
-  height: 36px;
+  width: clamp(36px, 4.8dvh, 44px);
+  height: clamp(36px, 4.8dvh, 44px);
   border-radius: 7px;
   background: var(--bg-obsidian);
   color: var(--ink-white);
@@ -335,7 +341,7 @@ body::before {
 .tg-title {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(15px, 4.3vw, 20.5px);
+  font-size: clamp(16px, 4.5vw, 21px);
   line-height: 1.04;
   letter-spacing: 0.01em;
   text-transform: uppercase;
@@ -345,7 +351,7 @@ body::before {
 
 .tg-sub {
   margin-top: 2px;
-  font-size: 12px;
+  font-size: clamp(12px, 1.5dvh, 13.5px);
   line-height: 1.28;
   color: #3E3E3A;
 }
@@ -374,7 +380,7 @@ body::before {
 .platform-dock {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 7px;
+  gap: clamp(7px, 1.1dvh, 11px);
 }
 
 .dock-tile {
@@ -382,9 +388,9 @@ body::before {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
-  padding: 8px 6px;
-  min-height: 54px;
+  gap: clamp(4px, 0.7dvh, 7px);
+  padding: clamp(8px, 1.3dvh, 14px) 6px;
+  min-height: clamp(54px, 8.2dvh, 78px);
   background: #111111;
   border: 1px solid rgba(255, 255, 255, 0.10);
   border-radius: 10px;
@@ -393,8 +399,13 @@ body::before {
   transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
 }
 
+.dock-tile svg {
+  width: clamp(21px, 2.8dvh, 26px);
+  height: clamp(21px, 2.8dvh, 26px);
+}
+
 .dock-label {
-  font-size: 11.5px;
+  font-size: clamp(11.5px, 1.5dvh, 13px);
   font-weight: 500;
   letter-spacing: 0.01em;
   white-space: nowrap;
@@ -426,7 +437,7 @@ body::before {
 .utility-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 7px;
+  gap: clamp(7px, 1.1dvh, 11px);
   padding: 0;
 }
 
@@ -435,13 +446,13 @@ body::before {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  min-height: 40px;
-  padding: 8px 12px;
+  min-height: clamp(40px, 5.8dvh, 52px);
+  padding: clamp(8px, 1.2dvh, 12px) 12px;
   background: #0E0E0E;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 10px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: clamp(12px, 1.55dvh, 13.5px);
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -471,11 +482,11 @@ body::before {
   color: var(--bg-obsidian);
 }
 
-/* 3. Bottom Animated Bookend (Full-Width Unclipped Cat Stage + Flow Colophon) */
+/* 3. Bottom Animated Bookend (Exact 640x324 Natural Ratio, Zero Black Void) */
 .bottom-stage {
   position: relative;
-  height: 100%;
-  min-height: 0;
+  flex: 0 0 auto;
+  height: auto;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -484,10 +495,11 @@ body::before {
 
 .studio-stage {
   position: relative;
-  flex: 1 1 0;
-  min-height: 0;
+  flex: 0 0 auto;
   width: 100%;
-  padding: 2px 0 0;
+  aspect-ratio: 640 / 324;
+  max-height: 28dvh;
+  padding: 0;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -503,14 +515,12 @@ body::before {
   justify-content: center;
   width: 100%;
   height: 100%;
-  min-height: 0;
 }
 
 .story-art {
   display: block;
   width: 100%;
   height: 100%;
-  max-height: 100%;
   object-fit: contain;
   object-position: center bottom;
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 2%, #000 98%, transparent 100%);
@@ -526,7 +536,7 @@ body::before {
   position: relative;
   flex: 0 0 auto;
   pointer-events: none;
-  padding: 2px 12px 7px;
+  padding: 4px 12px 8px;
   background: transparent;
   text-align: center;
   font-family: var(--font-mono);
@@ -565,9 +575,9 @@ a:focus-visible {
   .hero {
     flex: 0 0 auto;
     height: auto;
-    min-height: 156px;
+    min-height: 144px;
     gap: 18px;
-    padding: 20px 22px 16px;
+    padding: 16px 22px 14px;
   }
   .age-stamp {
     top: 14px;
@@ -584,7 +594,9 @@ a:focus-visible {
     font-size: 16.5px;
   }
   .hub-stack {
-    padding: 0 22px;
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    padding: 0 22px 6px;
     gap: 12px;
   }
   .ep-card {
@@ -619,14 +631,16 @@ a:focus-visible {
   }
   .bottom-stage {
     flex: 0 0 auto;
-    height: 240px;
-    min-height: 240px;
+    height: auto;
+    min-height: 0;
   }
   .studio-stage {
-    flex: 1 1 0;
+    flex: 0 0 auto;
+    width: 100%;
+    aspect-ratio: 640 / 324;
     height: auto;
-    min-height: 196px;
-    max-height: none;
+    min-height: 0;
+    max-height: 220px;
     padding: 4px 0 0;
   }
   .story-art {
