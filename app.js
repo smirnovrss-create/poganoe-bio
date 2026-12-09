@@ -99,7 +99,7 @@
       var numMatch = fullTitle.match(/#\d+/);
       if (numEl && numMatch) numEl.textContent = numMatch[0];
       var titleBody = fullTitle.replace(/^#\d+\s+/, '');
-      var maxTitleLen = window.innerWidth < 400 ? 60 : 72;
+      var maxTitleLen = window.innerWidth < 400 ? 74 : 88;
       if (titleEl) {
         var displayTitle = titleBody.length > maxTitleLen ? cleanSummary(titleBody, maxTitleLen) : bindPrepositions(titleBody);
         titleEl.textContent = displayTitle;
